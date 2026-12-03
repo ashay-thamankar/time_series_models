@@ -10,3 +10,5 @@ statsmodels
 pmdarima
 prophet
 lightgbm
+tensorflow
+torch
