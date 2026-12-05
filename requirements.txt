@@ -12,3 +12,6 @@ prophet
 lightgbm
 tensorflow
 torch
+pytorch-forecasting
+lightning
+tensorboard
